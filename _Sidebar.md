@@ -1,2 +1,4 @@
 - [Home](https://github.com/littlewhywhat/extrace/wiki/Home)
 - [Artifacts](https://github.com/littlewhywhat/extrace/wiki/Artifacts)
+  - [Domain Model](https://github.com/littlewhywhat/extrace/wiki/Domain-Model)
+  - [Class Diagram](https://github.com/littlewhywhat/extrace/wiki/Class-Diagram)
