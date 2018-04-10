@@ -1,0 +1,2 @@
+- [Domain model](https://github.com/littlewhywhat/extrace/wiki/Domain-model)
+- [Class diagram](https://github.com/littlewhywhat/extrace/wiki/Class-diagram)
